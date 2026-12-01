@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://ddragon.leagueoflegends.com; connect-src 'self' https://ddragon.leagueoflegends.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0a101b">
+<meta name="description" content="自分のチャンピオンプールで、ドラフトと試合の振り返りを。">
+<link rel="stylesheet" href="./css/app.css">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./assets/icon-192.png">
+<link rel="icon" type="image/png" href="./assets/icon-192.png">
+<title>PIXIE DRAFT LAB</title>
+</head>
+<body>
+<a class="skip" href="#main">メインへ移動</a>
+<aside class="sidebar">
+  <a class="brand" href="#home"><img src="./assets/icon-192.png" width="40" height="40" alt=""><span>PIXIE<span class="brand-gold"> DRAFT LAB</span><small>LEAGUE OF LEGENDS</small></span></a>
+  <nav id="nav" aria-label="メインナビゲーション"></nav>
+  <div class="sidebar-end"><span class="patch" id="patch"></span><small>非公式ファンツール</small></div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><span id="breadcrumb">ホーム</span><span id="top-patch" class="patch"></span></header>
+  <main id="main" tabindex="-1"><p class="panel">データを読み込んでいます…</p></main>
+  <footer>PIXIE DRAFT LAB は Riot Games の承認を受けておらず、Riot Games またはその製品の制作・管理に関わる者の見解を反映するものではありません。Riot Games および League of Legends は Riot Games, Inc. の商標または登録商標です。</footer>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"><header><h2 id="dialog-title"></h2><button id="close-dialog" aria-label="閉じる">×</button></header><div id="dialog-body"></div></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
